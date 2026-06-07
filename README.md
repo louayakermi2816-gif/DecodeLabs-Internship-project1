@@ -17,8 +17,8 @@ This project is the first milestone of an Industrial Training Kit (Batch 2026). 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-   cd REPO_NAME
+   git clone https://github.com/louayakermi2816-gif/Rule-Based-AI-Chatbot-Logic-Engine-v1.0-.git
+   cd Rule-Based-AI-Chatbot-Logic-Engine-v1.0-
    ```
 2. (Optional) Create a virtual environment:
    ```bash
