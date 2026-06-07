@@ -1,6 +1,6 @@
 # ============================================================
 # Logic Engine v1.0
-# Project 1: Rule-Based AI Chatbot
+# Rule-Based AI Chatbot
 # Author: Louay — ENSTAB, Tunisia
 # ============================================================
 #
