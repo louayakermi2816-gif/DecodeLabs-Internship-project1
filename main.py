@@ -1,5 +1,5 @@
 # ============================================================
-# DecodeLabs Logic Engine v1.0
+# Logic Engine v1.0
 # Project 1: Rule-Based AI Chatbot
 # Author: Louay — ENSTAB, Tunisia
 # ============================================================
@@ -21,7 +21,7 @@
 
 RESPONSES = {
     # --- Greetings ---
-    "hello":        "Hi there! Welcome to the DecodeLabs Logic Engine.",
+    "hello":        "Hi there! Welcome to the Logic Engine.",
     "hi":           "Hello! How can I assist you today?",
     "hey":          "Hey! What can I do for you?",
     "good morning": "Good morning! Ready to build something great today?",
@@ -33,10 +33,10 @@ RESPONSES = {
     "see you":      "See you later! Don't forget to commit your code.",
 
     # --- About the Bot ---
-    "what is your name":  "I am the DecodeLabs Logic Engine v1.0 — a rule-based AI chatbot.",
+    "what is your name":  "I am the Logic Engine v1.0 — a rule-based AI chatbot.",
     "who made you":       "I was built by Louay, an engineering student at ENSTAB, Tunisia.",
-    "what can you do":    "I can answer questions about AI, engineering, and DecodeLabs. Try 'what is ai' or 'what is machine learning'.",
-    "how old are you":    "I was created in 2025 as part of the DecodeLabs Industrial Training Kit.",
+    "what can you do":    "I can answer questions about AI, engineering, and more. Try 'what is ai' or 'what is machine learning'.",
+    "how old are you":    "I was created in 2026 as part of an Industrial Training program.",
 
     # --- AI & Technical ---
     "what is ai":               "Artificial Intelligence is the science of building systems that perform tasks normally requiring human intelligence — like reasoning, learning, and decision-making.",
@@ -44,16 +44,16 @@ RESPONSES = {
     "what is deep learning":     "Deep Learning is a branch of Machine Learning using multi-layered neural networks to model complex patterns in large datasets.",
     "what is a neural network":  "A Neural Network is a computing architecture inspired by the human brain — layers of interconnected nodes that process and transform data.",
 
-    # --- DecodeLabs ---
-    "what is decodelabs":         "DecodeLabs is an industrial training program that teaches AI engineering through hands-on, project-based learning.",
-    "tell me about the training": "The DecodeLabs Training Kit covers rule-based systems, data pipelines, ML fundamentals, and hybrid AI architectures — all built from scratch.",
+    # --- Training Program ---
+    "what is this project":       "This is an industrial training program that teaches AI engineering through hands-on, project-based learning.",
+    "tell me about the training": "The Training Kit covers rule-based systems, data pipelines, ML fundamentals, and hybrid AI architectures — all built from scratch.",
 
     # --- Conversational ---
     "tell me a joke":  "Why do programmers prefer dark mode? Because light attracts bugs.",
     "thank you":       "You're welcome! Anything else I can help with?",
     "thanks":          "No problem! Let me know if you need anything else.",
     "how are you":     "I am functioning within normal parameters. How are you?",
-    "help":            "I can help with topics like AI, machine learning, and DecodeLabs. Type 'what can you do' for a full list.",
+    "help":            "I can help with topics like AI, machine learning, and more. Type 'what can you do' for a full list.",
 }
 
 # KEYWORDS dictionary — secondary fallback layer.
@@ -78,12 +78,12 @@ KEYWORDS = {
     "python":          "Python is one of the most popular languages for AI and data science — and it's what this chatbot is built with!",
 
     # --- Bot Identity ---
-    "name":     "I'm the DecodeLabs Logic Engine v1.0, built by Louay at ENSTAB.",
+    "name":     "I'm the Logic Engine v1.0, built by Louay at ENSTAB.",
     "who":      "I was created by Louay, an engineering student at ENSTAB, Tunisia.",
 
-    # --- DecodeLabs ---
-    "decode":   "DecodeLabs is an industrial AI training program. Ask 'what is decodelabs' for the full overview.",
-    "training": "The DecodeLabs Training Kit covers rule-based systems, data pipelines, and hybrid AI architectures.",
+    # --- Training Program ---
+    "decode":   "This is an industrial AI training program. Ask 'what is this project' for the full overview.",
+    "training": "The Training Kit covers rule-based systems, data pipelines, and hybrid AI architectures.",
 
     # --- Conversational ---
     "joke":     "Here's one: Why do programmers prefer dark mode? Because light attracts bugs!",
@@ -158,7 +158,7 @@ def main():
 
     # --- SYSTEM INITIALIZATION ---
     print("=" * 50)
-    print("  DecodeLabs Logic Engine v1.0")
+    print("  Logic Engine v1.0")
     print("  Type 'exit' to shut down.")
     print("=" * 50)
     print()

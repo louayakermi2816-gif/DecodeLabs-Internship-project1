@@ -1,7 +1,7 @@
-# DecodeLabs Project 1: Rule-Based AI Chatbot (Logic Engine v1.0)
+# Project 1: Rule-Based AI Chatbot (Logic Engine v1.0)
 
 ## 📌 Project Overview
-This project is the first milestone of the DecodeLabs Industrial Training Kit (Batch 2026). It demonstrates the fundamentals of **Rule-Based AI**, where intelligence is defined by a curated knowledge base and a multi-tier search logic rather than statistical learning.
+This project is the first milestone of an Industrial Training Kit (Batch 2026). It demonstrates the fundamentals of **Rule-Based AI**, where intelligence is defined by a curated knowledge base and a multi-tier search logic rather than statistical learning.
 
 ## ⚙️ Tech Stack
 * **Language:** Python 3.11
